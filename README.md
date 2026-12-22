@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/lucas-santostec"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:lucasnascimento1245@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 
-<br><br>
+<br>
 
 <img src="https://komarev.com/ghpvc/?username=tirolasca&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=00f0d1&labelColor=0d1117&style=for-the-badge" alt="Visualizações do perfil">
 
